@@ -1,0 +1,90 @@
+.box2{
+  height: 150vh;
+  width: 94.2vw;
+  background-color: aqua;
+  padding: 20px;
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+
+
+
+}
+.sub-box2{
+   height: 40vh;
+   width: 15vw;
+   background-color: white;
+   border-radius: 20px;
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 0px;
+  
+   
+
+}
+.watch{
+   height: 150px;
+   width: 150px;
+   text-align: center;
+  margin-left: 40px;
+
+}
+
+.button{
+    width: 100px;
+
+    color: white;
+  background-color: blue ;
+ 
+  margin-left: 60px;
+  border-radius: 10px;
+
+}
+.button:hover{
+  background-color: brown;
+}
+
+.price{
+    padding-top: -170px;
+}
+
+.alinerow{
+    width: 86vw;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+padding: 30px;
+
+
+
+}
+
+.alinerow2{
+    width: 86vw;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+padding: 30px;
+
+
+
+}
+.alinerow3{
+
+ width: 86vw;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+padding: 30px;
+
+
+
+
+
+}
+
+
